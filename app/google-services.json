@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "230691325782",
+    "project_id": "my-cake-store",
+    "storage_bucket": "my-cake-store.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:230691325782:android:40738f7215f599847df8f7",
+        "android_client_info": {
+          "package_name": "com.example.mycakestore"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "230691325782-asde6a6e2c91oiqesdjs40d4e7g9tcft.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBSzIImzWc7X5QFwpcJAcjGVl9OTS2KKE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "230691325782-asde6a6e2c91oiqesdjs40d4e7g9tcft.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
